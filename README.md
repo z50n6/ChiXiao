@@ -12,6 +12,8 @@
 </p>
 
 ---
+> 源码仓库地址：https://github.com/z50n6/ChiXiao-Source
+>
 
 ## 1. 项目定位
 
